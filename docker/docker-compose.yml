@@ -1,0 +1,13 @@
+version: '2'
+
+services:
+  jonathan_birthday:
+    build:
+      context: ..
+    restart: always
+    environment:
+      - "NODE_ENV=production"
+      - "PORT=8080"
+      - "KEY=ABCD-ASDF-QWERTY"
+    ports:
+      - "8080:8080"
